@@ -1,0 +1,126 @@
+/* =======================================
+   ESTILOS GERAIS E CORPO (BODY)
+   ======================================= */
+
+/* Estiliza o corpo da página */
+body {
+    background-color: #f0f8ff; /* Fundo bem clarinho (cor de água) */
+    font-family: Arial, sans-serif; /* Fonte padrão e simples */
+    color: #333; /* Cor do texto */
+    margin: 0; /* Remove margens padrão do navegador */
+    padding: 20px; /* Espaçamento interno */
+}
+
+/* Centraliza o conteúdo na tela */
+.container {
+    max-width: 600px; /* Largura máxima do formulário */
+    margin: 30px auto; /* Centraliza horizontalmente e dá margem superior */
+    background-color: #ffffff; /* Fundo branco para o formulário */
+    padding: 30px;
+    border-radius: 8px; /* Cantos arredondados */
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1); /* Sombra suave */
+}
+
+/* =======================================
+   ESTILOS DE TÍTULOS E TEXTOS
+   ======================================= */
+
+h1 {
+    color: #1e90ff; /* Azul vibrante */
+    text-align: center;
+    margin-bottom: 5px;
+}
+
+.container p {
+    text-align: center;
+    margin-bottom: 25px;
+    color: #666;
+}
+
+/* =======================================
+   ESTILOS DO FORMULÁRIO
+   ======================================= */
+
+/* Estiliza o grupo de campos (Dados Pessoais, Endereço, etc.) */
+.grupo-campos {
+    border: 1px solid #add8e6; /* Borda azul claro */
+    padding: 15px;
+    margin-bottom: 20px;
+    border-radius: 6px;
+}
+
+/* Estiliza o título de cada grupo (legend) */
+legend {
+    font-weight: bold;
+    color: #1e90ff;
+    padding: 0 10px;
+}
+
+/* Estiliza cada bloco de campo (label + input) */
+.campo {
+    margin-bottom: 15px;
+}
+
+.campo label {
+    display: block; /* Faz o label ocupar a linha toda */
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+/* Estiliza todos os inputs e o select */
+.campo input[type="text"],
+.campo input[type="email"],
+.campo input[type="tel"],
+.campo select {
+    width: 100%; /* Ocupa a largura total do seu bloco pai */
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box; /* Garante que o padding não aumente a largura total */
+}
+
+/* Estilo de foco (quando o usuário clica no campo) */
+.campo input:focus,
+.campo select:focus {
+    border-color: #1e90ff;
+    outline: none; /* Remove a borda de foco feia do navegador */
+}
+
+/* --- Tratamento Simples para os campos lado a lado (Número e Complemento) --- */
+/* (Este é um dos poucos lugares onde precisamos de algo um pouco mais elaborado) */
+.campo-flex {
+    display: flex; /* Coloca os elementos filhos lado a lado */
+    gap: 15px; /* Espaço entre eles */
+}
+
+/* Garante que, em telas pequenas, eles voltem a ficar um em cima do outro */
+@media (max-width: 480px) {
+    .campo-flex {
+        flex-direction: column; /* Altera para que fiquem em coluna */
+        gap: 0;
+    }
+}
+
+
+/* =======================================
+   BOTÃO
+   ======================================= */
+
+.botao-cadastro {
+    display: block; /* Faz o botão ocupar a linha toda */
+    width: 100%;
+    padding: 12px;
+    background-color: #008cff; /* Azul forte */
+    color: white;
+    border: none;
+    border-radius: 4px;
+    font-size: 1.1em;
+    font-weight: bold;
+    cursor: pointer; /* Transforma o mouse em uma mãozinha */
+    margin-top: 25px;
+    transition: background-color 0.3s; /* Transição suave para o efeito hover */
+}
+
+.botao-cadastro:hover {
+    background-color: #005fcc; /* Azul mais escuro ao passar o mouse */
+}
